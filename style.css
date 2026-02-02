@@ -29,7 +29,7 @@ body{
 }
 
 #envelope{
-    width: 1000px;
+    width: 500px;
     animation: pulse 1.5s infinite;
     cursor: pointer;
 }
@@ -63,7 +63,7 @@ body{
 
 .letter-window{
     width: 90vw;
-    max-width: 1000px;
+    max-width: 500px;
     aspect-ratio: 3/2;
     padding: 20px 20px 0 20px;
     display: flex;
@@ -99,7 +99,7 @@ p{
 }
 
 .purin {
-    width: 800px;
+    width: 500px;
     margin: 10px;
     transition: width 0.4s ease;
 }
@@ -120,13 +120,13 @@ p{
 }
 
 .btn{
-    width: 1000px;
+    width: 100px;
     cursor:pointer;
     user-select: none;
 }
 
 .yes-btn, .no-btn{
-width: 1000px; 
+width: 100px; 
 height: auto;
 display: inline-block;
 }
